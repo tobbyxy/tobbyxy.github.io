@@ -1,6 +1,5 @@
 # Learning Bioinformatics in 2026
 
-![A DNA double helix that turns into lines of bioinformatics code](header_dna_to_code.png)
 
 I've been writing about learning bioinformatics for years, and how we learn it keeps changing. Since AI took center stage, it has changed how academic institutions work and how each of us learns. It's no longer possible to dismiss the impact AI has on how we solve problems.
 
@@ -18,7 +17,6 @@ With AI, writing code is no longer the bottleneck. The focus is shifting toward 
 
 The right question always mattered. But as the models take more of the grunt work off our plates, more of our time goes into choosing that question and deciding where a project should go.
 
-![A pile of AI-generated outputs passes through a magnifying glass labeled Judgment; only three verified outputs are kept](judgment_generated_vs_kept.png)
 
 ## The catch: learning needs friction
 
@@ -38,7 +36,7 @@ Right now I'm learning how to call variants from viral sequences. I found a stat
 
 The interactive version doesn't replace the tutorial. It helps me understand it. I learn better when I can see the moving parts, and I can come at the same idea from several angles for little more than the cost of the tokens. This is one of the uses of AI I'm most excited about.
 
-![A read pileup against a reference sequence: 7 of 9 reads covering one position carry C instead of G, marking a likely variant, while a single mismatch in one read is a likely sequencing error](pileup_variant.png)
+
 
 ## Taste, experts and going back to foundations
 
